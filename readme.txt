@@ -128,4 +128,4 @@ Javascript Files:
 
 Thanks for downloading from StyleShout :)
 
-
+This project highlights entrepreneurship and innovation across Africa.
